@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact me</title>
+  </head>
+  <body>
+    <header>
+      <h1>Contact me</h1>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <form action="#" method="post">
+        <label for="name">Full Name:</label><br />
+        <input type="text" id="name" name="name" required /><br /><br />
+
+        <label for="email">Email Address:</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+        /><br /><br />
+
+        <label for="subject">Subject:</label><br />
+        <input type="text" id="subject" name="subject" required /><br /><br />
+
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="4" required></textarea
+        ><br /><br />
+
+        <label for="reason">Reason for Contact:</label><br />
+        <select id="reason" name="reason" required>
+          <option value="">--Select an option--</option>
+          <option value="collaboration">Collaboration</option>
+          <option value="question">Question</option>
+          <option value="feedback">Feedback</option></select
+        ><br /><br />
+
+        <fieldset>
+          <legend>Preferred Contact Method:</legend>
+          <input
+            type="radio"
+            id="emailContact"
+            name="contactMethod"
+            value="email"
+            required
+          />
+          <label for="emailContact">Email</label>
+
+          <input
+            type="radio"
+            id="phoneContact"
+            name="contactMethod"
+            value="phone"
+          />
+          <label for="phoneContact">Phone</label>
+        </fieldset>
+        <br />
+
+        <fieldset>
+          <legend>Subscribe to:</legend>
+          <input
+            type="checkbox"
+            id="newsletter"
+            name="subscribe"
+            value="newsletter"
+          />
+          <label for="newsletter">Newsletter</label>
+
+          <input
+            type="checkbox"
+            id="updates"
+            name="subscribe"
+            value="updates"
+          />
+          <label for="updates">Project Updates</label>
+        </fieldset>
+        <br />
+
+        <button type="submit">Send Message</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2025 Sheila Mwende Mugambi |
+        <a href="index.html">Back to Home</a>
+      </p>
+    </footer>
+  </body>
+</html>

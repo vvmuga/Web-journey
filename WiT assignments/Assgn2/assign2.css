@@ -1,0 +1,75 @@
+header, footer {
+  background: #222;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+section {
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1.5em;
+  margin: 1em auto;
+  max-width: 700px;
+}
+
+.bio {
+  font-family: Georgia, serif;
+  color: rgb(50, 50, 50);
+}
+
+.skills li {
+  color: hsl(140, 60%, 30%);
+  margin: 0.5em 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #444;
+  padding: 0.5rem;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+form label {
+  display: block;
+  margin-top: 0.5em;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 0.7em;
+  margin: 0.5em 0;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+form input:focus, form textarea:focus {
+  outline: 2px solid rgb(0, 128, 255);
+}
+
+button {
+  background: #28a745;
+  color: #fff;
+  padding: 0.7em 1.5em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #218838;
+}
+
+@media (max-width: 600px) {
+  section {
+    margin: 0.5em;
+    padding: 1em;
+  }
+}

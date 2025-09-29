@@ -1,0 +1,76 @@
+/* Body styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: hsl(30, 60%, 95%); /* HSL format */
+}
+
+/* Header */
+header {
+  background: #333; /* hex color */
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+#logo {
+  font-size: 2rem;
+  color: rgb(255, 180, 0); /* RGB format */
+}
+
+header a {
+  color: rgba(255, 255, 255, 0.8);
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #ff9800;
+}
+
+/* Welcome Section */
+.welcome {
+  text-align: center;
+  padding: 10vh 5vw;
+}
+
+/* Menu */
+.menu ul {
+  list-style: none;
+  padding: 0;
+  max-width: 500px;
+  margin: auto;
+}
+
+.menu li {
+  padding: 1em;
+  border-bottom: 1px solid #ccc;
+}
+
+.special {
+  color: rgb(200, 50, 50);
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  margin-top: 2em;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .menu li {
+    font-size: 1.1em;
+  }
+}
